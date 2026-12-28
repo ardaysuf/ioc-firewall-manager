@@ -1,5 +1,3 @@
-
-
 # IOC Firewall Manager
 
 A Windows desktop application for managing Indicators of Compromise (IOCs) and automatically synchronizing Windows Firewall rules using threat intelligence feeds published by the Turkish National Cyber Incident Response Center (USOM).
@@ -43,8 +41,8 @@ workers/        Background tasks
 Clone the repository
 
 ```bash
-git clone https://github.com/ardaysuf/ioc_firewall_manager.git
-cd ioc_firewall_manager
+git clone https://github.com/ardaysuf/ioc-firewall-manager.git
+cd ioc-firewall-manager
 ```
 
 Install dependencies
@@ -53,11 +51,7 @@ Install dependencies
 pip install -r requirements.txt
 ```
 
-Configure
-
-- Microsoft SQL Server
-- Database connection
-- API settings
+Copy `.env.example` to `.env` and set the values for your SQL Server and database.
 
 Run
 
